@@ -1,7 +1,7 @@
 export const profile = {
   name: "Muhammad Ahmed Imtiaz",
   role: "AI/ML Engineer",
-  tagline: "Train. Ship. Iterate.",
+  tagline: "Biometrics · Document AI · Computer Vision · LLMs",
   headline:
     "AI/ML engineer who built a production KYC/KYB/transaction-monitoring platform from scratch, now owning it end to end.",
   availability: "AI/ML Engineer @ Neuronix Technologies",
@@ -247,7 +247,7 @@ export const projects: Project[] = [
   {
     title: "Graph-Based Product Recommender",
     description:
-      "Link prediction on the Amazon co-purchase graph — Node2Vec embeddings plus a GraphSAGE model (0.848 AUC), exposed through a JWT-protected FastAPI /recommend endpoint with real ASIN mapping.",
+      "Link prediction on the Amazon co-purchase graph — Node2Vec embeddings plus a GraphSAGE model (AUC ≈ 0.85), exposed through a JWT-protected FastAPI /recommend endpoint with real ASIN mapping.",
     tech: ["GraphSAGE", "Node2Vec", "PyTorch", "FastAPI"],
     featured: false,
   },
