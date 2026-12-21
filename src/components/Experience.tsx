@@ -31,6 +31,7 @@ export default function Experience() {
                   </h3>
                   <p className="font-mono text-sm text-accent-bright">{job.period}</p>
                 </div>
+                {job.note && <p className="mt-1 text-sm text-ink-faint">{job.note}</p>}
                 <ul className="mt-3 space-y-2">
                   {job.bullets.map((bullet) => (
                     <li

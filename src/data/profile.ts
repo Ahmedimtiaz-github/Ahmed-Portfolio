@@ -3,7 +3,7 @@ export const profile = {
   role: "AI/ML Engineer",
   tagline: "Train. Ship. Iterate.",
   headline:
-    "I build production AI systems end-to-end — from biometric models for face, liveness, OCR and fingerprint verification to the FastAPI microservices, Kafka pipelines and secure APIs that put them in production.",
+    "AI/ML engineer who built a production KYC/KYB/transaction-monitoring platform from scratch, now owning it end to end.",
   availability: "AI/ML Engineer @ Neuronix Technologies",
   location: "Islamabad, Pakistan",
   email: "ahmedimtqureshi@gmail.com",
@@ -11,6 +11,7 @@ export const profile = {
   github: "https://github.com/Ahmedimtiaz-github",
   linkedin: "https://www.linkedin.com/in/muhammad-ahmed-imtiaz-68332b282",
   resumeUrl: "/Muhammad_Ahmed_Imtiaz_R.pdf",
+  cvUrl: "/Muhammad_Ahmed_Imtiaz_CV.pdf",
   /** Web3Forms public access key — safe to expose; it can only deliver mail to the owner. */
   web3formsKey: "bc18a6da-9628-4195-b6e8-85cfb7e99b81",
 };
@@ -22,7 +23,7 @@ export const stats = [
 export const about = {
   paragraphs: [
     "I'm an AI/ML Engineer at Neuronix Technologies and a BS Artificial Intelligence graduate from NUML Islamabad (Jan 2026). I got here through internships, a mentor-led deep learning fellowship and my own projects — and my focus has stayed the same throughout: applied ML that actually ships. Before biometrics I built voice AI agents, graph-based recommenders and RAG pipelines.",
-    "At Neuronix I'm a core engineer on a multi-tenant KYC platform — face matching, liveness detection, OCR and fingerprint recognition as Python/FastAPI microservices, with Go backends, Kafka event pipelines, PostgreSQL and Redis. I also designed its security layer: Ed25519-signed tokens, hierarchical RBAC, per-tenant API keys and HMAC-signed webhooks.",
+    "I joined Neuronix Technologies as an AI/ML intern in Mar 2026 and became an AI/ML Engineer in Sep 2026. I built NeuroVerify, a multi-tenant identity verification platform with four modules (KYC, KYB, AML transaction screening, AI case management): 20 services across 14 repositories, used by an external integrator through public REST APIs. My work spans biometric and document AI, sanctions/PEP screening, LLM-based case resolution and the secure backend behind them.",
     "I care about evaluation as much as the model itself: honest metrics (FAR/FRR/EER, AUC/F1), tracing failures to their root cause, and systems anyone can deploy and run.",
   ],
 };
@@ -40,6 +41,9 @@ export const skillGroups: SkillGroup[] = [
       "BERT",
       "CNNs (EfficientNet)",
       "XGBoost",
+      "ONNX Runtime",
+      "MediaPipe",
+      "RF-DETR",
       "RAG",
       "FAISS",
       "Embeddings",
@@ -47,9 +51,11 @@ export const skillGroups: SkillGroup[] = [
       "InsightFace",
       "PaddleOCR",
       "Fine-tuning & LoRA",
+      "Gemini API",
+      "Local LLMs (OpenAI-compatible)",
       "Rasa",
       "STT/TTS (whisper.cpp, Vosk, Coqui/Piper)",
-      "Model evaluation (AUC / F1, FAR / FRR / EER)",
+      "Model evaluation (AUC / F1, mAP, FAR / FRR / EER)",
     ],
   },
   {
@@ -57,7 +63,7 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       "Face matching (InsightFace)",
       "Liveness detection (ViT)",
-      "Fingerprint recognition (DeepPrint)",
+      "Fingerprint recognition (Ridgeformer)",
       "Contactless fingerprint R&D",
       "Image enhancement (CLAHE, ridge analysis)",
       "Image quality gates",
@@ -132,6 +138,8 @@ export type Experience = {
   role: string;
   company: string;
   period: string;
+  /** Optional sub-line shown under the title, e.g. role progression. */
+  note?: string;
   bullets: string[];
   tech: string[];
 };
@@ -140,26 +148,17 @@ export const experience: Experience[] = [
   {
     role: "AI/ML Engineer",
     company: "Neuronix Technologies",
-    period: "Sep 2026 – Present",
+    period: "Mar 2026 – Present",
+    note: "AI/ML Intern Mar – Aug 2026; AI/ML Engineer since Sep 2026.",
     bullets: [
-      "Core AI/ML engineer for KYC on a multi-tenant identity verification platform (KYC, KYB, transaction screening) serving external integrators via public REST APIs.",
-      "Designed the platform's security layer: a shared Go auth library with Ed25519-signed tokens and Redis-backed sessions (instant revocation), hierarchical RBAC, per-tenant hashed API keys with rate limiting, and APISIX gateway hardening.",
-      "Built a signed webhook system (HMAC-SHA256, transactional outbox, retries with backoff) and an async verification API with idempotent request IDs, a leased job queue and an OpenAPI 3.1 spec.",
-      "Fixed a fingerprint false-accept issue — traced it to a scanner-trained model (DeepPrint) applied to phone images, unified decision thresholds, and added an image validation gate (blur, ridge-pattern checks) and enhancement pipeline (CLAHE, scale normalisation).",
-      "Led R&D on contactless fingerprint recognition: evaluated models (Ridgeformer, C2CL) and datasets (RidgeBase, ISPFD, HKPolyU, synthetic IMPOSE) for licensing and fine-tuning strategy (partial fine-tuning, LoRA).",
+      "KYC platform: Built the KYC module from scratch: Go services calling Python/FastAPI AI models in parallel, a Kafka pipeline, a PostgreSQL rule engine, an idempotent async API and Next.js dashboards.",
+      "Security and integrations: Designed a shared Go auth library (Ed25519 tokens, Redis sessions, custom-role RBAC, rate-limited API keys) and HMAC-signed webhooks; closed a cross-tenant data leak.",
+      "Document AI: Trained RF-DETR forgery models for CNIC, passport and licence (CNIC mAP@50 99.8%), added photocopy and pixel-tampering checks, and rebuilt PaddleOCR extraction with MRZ checks.",
+      "Biometrics investigation: Traced fingerprint false accepts to a scanner-trained model, added a quality gate and alignment, then moved to Ridgeformer (0/400 false accepts); reviewed model licences.",
+      "Screening and AI decisions: Combined OpenSanctions and Dilisense with custom name scoring; built an LLM layer that decides KYC, KYB and AML cases against written policies, escalating the rest to humans.",
+      "KYB and AML: Initiated both modules and took full ownership in Dec 2026: agentic KYB (registry lookups, web search, Gemini agents, UBO screening) and AML screening (rules, XGBoost, Isolation Forest).",
     ],
-    tech: ["Python", "Go", "Redis", "PostgreSQL", "APISIX", "OpenAPI", "DeepPrint", "LoRA"],
-  },
-  {
-    role: "AI/ML Intern",
-    company: "Neuronix Technologies",
-    period: "Mar 2026 – Aug 2026",
-    bullets: [
-      "Built the core biometric verification services as Python/FastAPI microservices: face matching (InsightFace), liveness detection (ViT), OCR (PaddleOCR) and fingerprint matching (DeepPrint).",
-      "Designed an event-driven pipeline with Apache Kafka: a Go data-acquisition service calling AI services in parallel, a Go consumer persisting results to PostgreSQL, and a Go/Gin backend serving Next.js admin and client portals.",
-      "Containerized and deployed the full stack with Docker Compose on Linux, resolving production issues in Kafka networking, model memory limits and service orchestration.",
-    ],
-    tech: ["FastAPI", "Go", "Kafka", "PostgreSQL", "Docker", "Next.js", "InsightFace", "PaddleOCR"],
+    tech: ["Python", "FastAPI", "Go", "Kafka", "PostgreSQL", "Redis", "Next.js", "RF-DETR", "PaddleOCR", "Ridgeformer"],
   },
   {
     role: "AI/ML Intern & Team Lead",
@@ -202,10 +201,20 @@ export type Project = {
   highlights?: string[];
   tech: string[];
   github?: string;
+  /** Shown instead of the GitHub link when there is none. Defaults to "Internship / private work". */
+  privateLabel?: string;
   featured: boolean;
 };
 
 export const projects: Project[] = [
+  {
+    title: "NeuroVerify",
+    description:
+      "Multi-tenant identity verification platform (KYC, KYB, AML screening, AI case management). Face match, blink liveness, fingerprint (Ridgeformer), document forgery (RF-DETR), OCR (PaddleOCR), sanctions/PEP screening and LLM case resolution.",
+    tech: ["Python", "FastAPI", "Go", "Kafka", "PostgreSQL", "Redis", "Docker", "PyTorch"],
+    privateLabel: "Proprietary – company work",
+    featured: true,
+  },
   {
     title: "Agentic RAG Smart Farming Advisor",
     description:
@@ -233,7 +242,7 @@ export const projects: Project[] = [
       "Sentiment analytics platform: fine-tuned BERT on Uber reviews served to a Flutter app through Flask APIs, plus a Rasa chatbot answering NUML transport queries from MySQL behind an API-key-protected FastAPI proxy, with in-app analytics visualisations.",
     tech: ["BERT", "Rasa", "Flask", "FastAPI", "MySQL", "Flutter"],
     github: "https://github.com/Ahmedimtiaz-github/MODEL_FYP.ipynb",
-    featured: true,
+    featured: false,
   },
   {
     title: "Graph-Based Product Recommender",

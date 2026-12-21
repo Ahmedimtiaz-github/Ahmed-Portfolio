@@ -42,6 +42,14 @@ export default function Hero() {
             >
               Download resume ↓
             </a>
+            <a
+              href={profile.cvUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-edge-bright px-6 py-3 text-sm font-semibold text-ink hover:border-accent hover:text-accent-bright transition-colors"
+            >
+              Download CV ↓
+            </a>
           </div>
 
           <dl className="mt-12 grid max-w-xs grid-cols-2 gap-6">

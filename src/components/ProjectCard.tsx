@@ -3,7 +3,11 @@ import { type Project } from "@/data/profile";
 
 function GitHubLink({ project }: { project: Project }) {
   if (!project.github) {
-    return <span className="font-mono text-xs text-ink-faint">Internship / private work</span>;
+    return (
+      <span className="font-mono text-xs text-ink-faint">
+        {project.privateLabel ?? "Internship / private work"}
+      </span>
+    );
   }
   return (
     <a
