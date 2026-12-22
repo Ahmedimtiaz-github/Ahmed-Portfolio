@@ -152,7 +152,7 @@ export const experience: Experience[] = [
     company: "Neuronix Technologies",
     period: "Mar 2026 – Present",
     note: "AI/ML Intern Mar – Aug 2026; AI/ML Engineer since Sep 2026.",
-    activity: "893 commits · 14 private repositories · 69 pull requests reviewed and merged · since Jun 2026",
+    activity: "893 commits · 14 private repositories · 69 pull requests reviewed and merged · Bitbucket history since Mar 2026",
     bullets: [
       "KYC platform: Built the KYC module from scratch: Go services calling Python/FastAPI AI models in parallel, a Kafka pipeline, a PostgreSQL rule engine, an idempotent async API and Next.js dashboards.",
       "Security and integrations: Designed a shared Go auth library (Ed25519 tokens, Redis sessions, custom-role RBAC, rate-limited API keys) and HMAC-signed webhooks; closed a cross-tenant data leak.",
