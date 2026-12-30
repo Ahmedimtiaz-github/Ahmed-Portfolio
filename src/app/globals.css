@@ -36,6 +36,13 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Jump straight to anchors instead of smooth-scrolling when reduced motion is requested */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   background-color: var(--color-base);
   color: var(--color-ink);

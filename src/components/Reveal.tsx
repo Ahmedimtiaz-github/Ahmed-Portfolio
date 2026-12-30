@@ -8,7 +8,10 @@ type RevealProps = {
   className?: string;
 };
 
-/** Fades content in with a slight upward slide the first time it scrolls into view. */
+/**
+ * Fades content in with a slight upward slide the first time it scrolls into view.
+ * With prefers-reduced-motion: reduce, content is shown immediately with no fade or slide.
+ */
 export default function Reveal({ children, delay = 0, className = "" }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
@@ -35,7 +38,7 @@ export default function Reveal({ children, delay = 0, className = "" }: RevealPr
       style={{ transitionDelay: `${delay}ms` }}
       className={`transition-all duration-700 ease-out ${
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-      } ${className}`}
+      } motion-reduce:transition-none motion-reduce:opacity-100 motion-reduce:translate-y-0 ${className}`}
     >
       {children}
     </div>

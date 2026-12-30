@@ -12,13 +12,15 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/muhammad-ahmed-imtiaz-68332b282",
   resumeUrl: "/Muhammad_Ahmed_Imtiaz_R.pdf",
   cvUrl: "/Muhammad_Ahmed_Imtiaz_CV.pdf",
+  recommendationsUrl:
+    "https://www.linkedin.com/in/muhammad-ahmed-imtiaz-68332b282/details/recommendations/",
   /** Web3Forms public access key — safe to expose; it can only deliver mail to the owner. */
   web3formsKey: "bc18a6da-9628-4195-b6e8-85cfb7e99b81",
 };
 
 export const stats = [
   { value: "10+", label: "Projects shipped" },
-  { value: "4", label: "Industry roles" },];
+  { value: "3", label: "Industry roles" },];
 
 export const about = {
   paragraphs: [
@@ -198,6 +200,42 @@ export const experience: Experience[] = [
   },
 ];
 
+export type Recommendation = {
+  name: string;
+  role: string;
+  linkedin: string;
+  /** Shown verbatim — do not edit the wording. */
+  text: string;
+};
+
+/** LinkedIn recommendations, shown in this order. Add new ones to the end. */
+export const recommendations: Recommendation[] = [
+  {
+    name: "Muhammad Sheraz Yaseen",
+    role: "AI Product Manager · Direct manager at Neuronix",
+    linkedin: "https://www.linkedin.com/in/msyaseen",
+    text: "I have managed Ahmed directly on some product features during his time at Neuronix. He has good learning curve to achieve the deadline of tasks while doing the R&D about the AI/ML tools and technologies. He has shown a good speed in working on an MVP for company's portfolio using LLMs properly.",
+  },
+  {
+    name: "Muhammad Sami Ullah",
+    role: "AI/ML Engineer · Colleague at Neuronix (different team)",
+    linkedin: "https://www.linkedin.com/in/muhammadsamiullah-ai",
+    text: "I had the pleasure of working alongside Muhammad Ahmed Imtiaz at Neuronix Technologies, where his dedication as an AI/ML Engineer consistently stood out. Even while working across different teams, he was always remarkably cooperative, approachable, and willing to lend a hand or share insights whenever needed. His technical depth in building production AI systems paired with his collaborative mindset makes him a real asset to any engineering team.",
+  },
+  {
+    name: "Hamza Janjua",
+    role: "Full Stack Software Engineer · Colleague at Neuronix (different team)",
+    linkedin: "https://www.linkedin.com/in/hamza-janjua",
+    text: "It was a pleasure working alongside Ahmed at Neuronix Technologies. Although we were in different teams, we often exchanged ideas and discussed technical challenges, project decisions, and solutions. Ahmed's dedication to his work, strong technical understanding, and thoughtful approach to problem-solving really stand out. He's approachable, collaborative, and always open to sharing ideas. He's genuinely a great person to have on any team.",
+  },
+  {
+    name: "Muhammad Usman",
+    role: "Full Stack Software Engineer · Colleague at Neuronix (same team)",
+    linkedin: "https://www.linkedin.com/in/muhammad-usman-devwork",
+    text: "I really enjoyed working with Ahmed at Neuronix Technologies. He is a knowledgeable, friendly, and supportive person who is always willing to help others and share his knowledge. I appreciate his positive attitude, eagerness to learn, and passion for AI/ML. He is a great team player, and I'm sure he'll be a valuable addition to any team. Wishing him all the best in his future journey!",
+  },
+];
+
 export type Project = {
   title: string;
   description: string;
@@ -327,6 +365,7 @@ export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
+  { label: "Recommendations", href: "#recommendations" },
   { label: "Projects", href: "#projects" },
   { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },

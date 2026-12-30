@@ -7,7 +7,7 @@ export default function Education() {
     <section id="education" className="scroll-mt-24 py-20">
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
-          <SectionHeading eyebrow="05 · Education" title="Education & certifications" />
+          <SectionHeading eyebrow="06 · Education" title="Education & certifications" />
         </Reveal>
 
         <div className="grid gap-10 lg:grid-cols-[1.5fr_1fr]">

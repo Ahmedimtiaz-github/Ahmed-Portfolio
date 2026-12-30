@@ -12,7 +12,7 @@ export default function Projects() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="04 · Projects"
+            eyebrow="05 · Projects"
             title="Selected work"
             description="Case studies with real metrics where I have them — accuracy, AUC and hit-rate, not just screenshots."
           />

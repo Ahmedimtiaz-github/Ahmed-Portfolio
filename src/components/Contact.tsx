@@ -32,7 +32,7 @@ export default function Contact() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="06 · Contact"
+            eyebrow="07 · Contact"
             title="Let's build something"
             description={`Based in ${profile.location} · always open to interesting AI/ML problems and collaborations.`}
           />

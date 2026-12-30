@@ -28,8 +28,8 @@ export default function Navbar() {
           <span className="text-ink-dim">.dev</span>
         </a>
 
-        {/* Desktop links */}
-        <ul className="hidden md:flex items-center gap-7">
+        {/* Desktop links (lg+: the full list no longer fits at md) */}
+        <ul className="hidden lg:flex items-center gap-7">
           {navLinks.map((link) => (
             <li key={link.href}>
               <a
@@ -58,7 +58,7 @@ export default function Navbar() {
           aria-label="Toggle navigation menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="md:hidden flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-md border border-edge"
+          className="lg:hidden flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-md border border-edge"
         >
           <span
             className={`block h-0.5 w-4 bg-ink transition-transform ${
@@ -78,7 +78,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <ul className="md:hidden border-t border-edge bg-base/95 backdrop-blur-md px-6 py-4 space-y-3">
+        <ul className="lg:hidden border-t border-edge bg-base/95 backdrop-blur-md px-6 py-4 space-y-3">
           {navLinks.map((link) => (
             <li key={link.href}>
               <a
