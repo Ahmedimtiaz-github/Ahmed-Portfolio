@@ -25,7 +25,7 @@ export const stats = [
 export const about = {
   paragraphs: [
     "I'm an AI/ML Engineer at Neuronix Technologies and a BS Artificial Intelligence graduate from NUML Islamabad (Jan 2026). I got here through internships, a mentor-led deep learning fellowship and my own projects — and my focus has stayed the same throughout: applied ML that actually ships. Before biometrics I built voice AI agents, graph-based recommenders and RAG pipelines.",
-    "I joined Neuronix Technologies as an AI/ML intern in Mar 2026 and became an AI/ML Engineer in Sep 2026. I built NeuroVerify, a multi-tenant identity verification platform with four modules (KYC, KYB, AML transaction screening, AI case management): 20 services across 14 repositories, used by an external integrator through public REST APIs. My work spans biometric and document AI, sanctions/PEP screening, LLM-based case resolution and the secure backend behind them.",
+    "I joined Neuronix Technologies as an AI/ML intern in Mar 2026 and became an AI/ML Engineer in Sep 2026. I built a multi-tenant identity verification platform with four modules (KYC, KYB, AML transaction screening, AI case management): 20 services across 14 repositories, used by an external integrator through public REST APIs. My work spans biometric and document AI, sanctions/PEP screening, LLM-based case resolution and the secure backend behind them.",
     "I care about evaluation as much as the model itself: honest metrics (FAR/FRR/EER, AUC/F1), tracing failures to their root cause, and systems anyone can deploy and run.",
   ],
 };
@@ -261,7 +261,7 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "NeuroVerify",
+    title: "Identity Verification Platform (KYC · KYB · AML)",
     description:
       "Multi-tenant identity verification platform (KYC, KYB, AML screening, AI case management). Face match, blink liveness, fingerprint (Ridgeformer), document forgery (RF-DETR), OCR (PaddleOCR), sanctions/PEP screening and LLM case resolution.",
     tech: ["Python", "FastAPI", "Go", "Kafka", "PostgreSQL", "Redis", "Docker", "PyTorch"],
