@@ -19,7 +19,7 @@ export const profile = {
 };
 
 export const stats = [
-  { value: "10+", label: "Projects shipped" },
+  { value: "9", label: "Projects shipped" },
   { value: "3", label: "Industry roles" },];
 
 export const about = {
@@ -221,6 +221,18 @@ export const recommendations: Recommendation[] = [
     role: "AI/ML Engineer · Colleague at Neuronix (different team)",
     linkedin: "https://www.linkedin.com/in/muhammadsamiullah-ai",
     text: "I had the pleasure of working alongside Muhammad Ahmed Imtiaz at Neuronix Technologies, where his dedication as an AI/ML Engineer consistently stood out. Even while working across different teams, he was always remarkably cooperative, approachable, and willing to lend a hand or share insights whenever needed. His technical depth in building production AI systems paired with his collaborative mindset makes him a real asset to any engineering team.",
+  },
+  {
+    name: "Asim Ilyas",
+    role: "AI/ML Engineer · Colleague at Neuronix (different team)",
+    linkedin: "https://www.linkedin.com/in/asim-ilyas-a38b263a2",
+    text: "I had the pleasure of working with Ahmed at Neuronix Technologies as fellow AI/ML Engineers. He has strong technical skills, a great ability to identify optimized models, and a practical approach to problem-solving. He is dedicated, quick to learn, and takes ownership of his work. I highly recommend him as a skilled AI/ML Engineer.",
+  },
+  {
+    name: "Hasan Irfan",
+    role: "Full Stack Software Engineer · Colleague at Neuronix (different team)",
+    linkedin: "https://www.linkedin.com/in/hasan-irfan",
+    text: "Ahmed is a talented AI/ML Engineer with strong expertise in developing intelligent solutions and working in complex technical systems. His work on KYC/KYB solutions, including AI-driven capabilities, machine learning model training, role based access control and much more reflects his solid and technical knowledge. He has a strong problem solving mindset, a genuine interest in emerging technologies and the ability to approach complex requirements with practical solutions.",
   },
   {
     name: "Hamza Janjua",
